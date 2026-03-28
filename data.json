@@ -1,0 +1,12 @@
+[
+  {
+    "title": "المنتج الأول",
+    "price": "5000 SYP",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+  },
+  {
+    "title": "المنتج الثاني",
+    "price": "7500 SYP",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png"
+  }
+]
